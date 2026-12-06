@@ -7,3 +7,5 @@ on Android. Each folder is one script with its own README.
   type, and archive files after 30 days.
 
 `make test` and `make lint` run every script's tests and checks.
+
+Licensed under the [GNU GPL v3](LICENSE).
